@@ -1,3 +1,9 @@
+name: rename and zip
+
+on:
+  workflow_dispatch: 
+
+jobs:  
   - name: Setup Python
     uses: actions/setup-python@v4
     with:
